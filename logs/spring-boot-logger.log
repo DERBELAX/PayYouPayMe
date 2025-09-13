@@ -1,0 +1,290 @@
+2025-09-13 10:54:18 - Starting PayYouPayMeApplication using Java 21.0.6 with PID 99666 (/Users/marwaderbel/workspace/Ecf_JavaSpringBoot-main/target/classes started by marwaderbel in /Users/marwaderbel/workspace/Ecf_JavaSpringBoot-main)
+2025-09-13 10:54:18 - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 10:54:18 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 10:54:18 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 10:54:18 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 10:54:18 - Finished Spring Data repository scanning in 28 ms. Found 4 JPA repository interfaces.
+2025-09-13 10:54:18 - Tomcat initialized with port 8081 (http)
+2025-09-13 10:54:18 - Starting service [Tomcat]
+2025-09-13 10:54:18 - Starting Servlet engine: [Apache Tomcat/10.1.36]
+2025-09-13 10:54:18 - Initializing Spring embedded WebApplicationContext
+2025-09-13 10:54:18 - Root WebApplicationContext: initialization completed in 738 ms
+2025-09-13 10:54:18 - HikariPool-1 - Starting...
+2025-09-13 10:54:19 - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:pypm user=ROOT
+2025-09-13 10:54:19 - HikariPool-1 - Start completed.
+2025-09-13 10:54:19 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-13 10:54:19 - HHH000412: Hibernate ORM core version 6.6.8.Final
+2025-09-13 10:54:19 - HHH000026: Second-level cache disabled
+2025-09-13 10:54:19 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 10:54:19 - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 10:54:19 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-13 10:54:19 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-13 10:54:19 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 10:54:19 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 10:54:20 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 10:54:20 - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-09-13 10:54:20 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:pypm'
+2025-09-13 10:54:20 - LiveReload server is running on port 35729
+2025-09-13 10:54:20 - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-09-13 10:54:20 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 10:54:20 - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-09-13 10:54:20 - HikariPool-1 - Shutdown initiated...
+2025-09-13 10:54:20 - HikariPool-1 - Shutdown completed.
+2025-09-13 10:54:20 - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-13 10:54:20 - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-09-13 10:54:46 - Starting PayYouPayMeApplication using Java 21.0.6 with PID 310 (/Users/marwaderbel/workspace/Ecf_JavaSpringBoot-main/target/classes started by marwaderbel in /Users/marwaderbel/workspace/Ecf_JavaSpringBoot-main)
+2025-09-13 10:54:46 - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 10:54:46 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 10:54:46 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 10:54:46 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 10:54:46 - Finished Spring Data repository scanning in 25 ms. Found 4 JPA repository interfaces.
+2025-09-13 10:54:47 - Tomcat initialized with port 8081 (http)
+2025-09-13 10:54:47 - Starting service [Tomcat]
+2025-09-13 10:54:47 - Starting Servlet engine: [Apache Tomcat/10.1.36]
+2025-09-13 10:54:47 - Initializing Spring embedded WebApplicationContext
+2025-09-13 10:54:47 - Root WebApplicationContext: initialization completed in 706 ms
+2025-09-13 10:54:47 - HikariPool-1 - Starting...
+2025-09-13 10:54:47 - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:pypm user=ROOT
+2025-09-13 10:54:47 - HikariPool-1 - Start completed.
+2025-09-13 10:54:47 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-13 10:54:47 - HHH000412: Hibernate ORM core version 6.6.8.Final
+2025-09-13 10:54:47 - HHH000026: Second-level cache disabled
+2025-09-13 10:54:47 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 10:54:47 - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 10:54:47 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-13 10:54:47 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-13 10:54:47 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 10:54:48 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 10:54:48 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 10:54:48 - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-09-13 10:54:48 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:pypm'
+2025-09-13 10:54:48 - LiveReload server is running on port 35729
+2025-09-13 10:54:48 - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-09-13 10:54:48 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 10:54:48 - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-09-13 10:54:48 - HikariPool-1 - Shutdown initiated...
+2025-09-13 10:54:48 - HikariPool-1 - Shutdown completed.
+2025-09-13 10:54:48 - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-13 10:54:48 - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-09-13 10:54:59 - Starting PayYouPayMeApplication using Java 21.0.6 with PID 516 (/Users/marwaderbel/workspace/Ecf_JavaSpringBoot-main/target/classes started by marwaderbel in /Users/marwaderbel/workspace/Ecf_JavaSpringBoot-main)
+2025-09-13 10:54:59 - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 10:54:59 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 10:54:59 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 10:54:59 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 10:55:00 - Finished Spring Data repository scanning in 33 ms. Found 4 JPA repository interfaces.
+2025-09-13 10:55:00 - Tomcat initialized with port 8081 (http)
+2025-09-13 10:55:00 - Starting service [Tomcat]
+2025-09-13 10:55:00 - Starting Servlet engine: [Apache Tomcat/10.1.36]
+2025-09-13 10:55:00 - Initializing Spring embedded WebApplicationContext
+2025-09-13 10:55:00 - Root WebApplicationContext: initialization completed in 683 ms
+2025-09-13 10:55:00 - HikariPool-1 - Starting...
+2025-09-13 10:55:00 - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:pypm user=ROOT
+2025-09-13 10:55:00 - HikariPool-1 - Start completed.
+2025-09-13 10:55:00 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-13 10:55:00 - HHH000412: Hibernate ORM core version 6.6.8.Final
+2025-09-13 10:55:00 - HHH000026: Second-level cache disabled
+2025-09-13 10:55:00 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 10:55:00 - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 10:55:00 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-13 10:55:01 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-13 10:55:01 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 10:55:01 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 10:55:01 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 10:55:01 - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-09-13 10:55:01 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:pypm'
+2025-09-13 10:55:01 - LiveReload server is running on port 35729
+2025-09-13 10:55:01 - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-09-13 10:55:01 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 10:55:01 - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-09-13 10:55:01 - HikariPool-1 - Shutdown initiated...
+2025-09-13 10:55:01 - HikariPool-1 - Shutdown completed.
+2025-09-13 10:55:01 - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-13 10:55:02 - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2025-09-13 10:55:36 - Starting PayYouPayMeApplication using Java 21.0.6 with PID 1550 (/Users/marwaderbel/workspace/Ecf_JavaSpringBoot-main/target/classes started by marwaderbel in /Users/marwaderbel/workspace/Ecf_JavaSpringBoot-main)
+2025-09-13 10:55:36 - No active profile set, falling back to 1 default profile: "default"
+2025-09-13 10:55:36 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-13 10:55:36 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-13 10:55:37 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-13 10:55:37 - Finished Spring Data repository scanning in 25 ms. Found 4 JPA repository interfaces.
+2025-09-13 10:55:37 - Tomcat initialized with port 8081 (http)
+2025-09-13 10:55:37 - Starting service [Tomcat]
+2025-09-13 10:55:37 - Starting Servlet engine: [Apache Tomcat/10.1.36]
+2025-09-13 10:55:37 - Initializing Spring embedded WebApplicationContext
+2025-09-13 10:55:37 - Root WebApplicationContext: initialization completed in 689 ms
+2025-09-13 10:55:37 - HikariPool-1 - Starting...
+2025-09-13 10:55:37 - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:pypm user=ROOT
+2025-09-13 10:55:37 - HikariPool-1 - Start completed.
+2025-09-13 10:55:37 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-13 10:55:37 - HHH000412: Hibernate ORM core version 6.6.8.Final
+2025-09-13 10:55:37 - HHH000026: Second-level cache disabled
+2025-09-13 10:55:37 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-13 10:55:37 - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-13 10:55:37 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-13 10:55:38 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-13 10:55:38 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 10:55:38 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-13 10:55:38 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-13 10:55:38 - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-09-13 10:55:38 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:pypm'
+2025-09-13 10:55:39 - LiveReload server is running on port 35729
+2025-09-13 10:55:39 - Tomcat started on port 8081 (http) with context path '/'
+2025-09-13 10:55:39 - Started PayYouPayMeApplication in 2.611 seconds (process running for 2.857)
+2025-09-13 10:56:33 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-13 10:56:33 - Initializing Servlet 'dispatcherServlet'
+2025-09-13 10:56:33 - Completed initialization in 1 ms
+2025-09-13 10:56:33 - [THYMELEAF][http-nio-8081-exec-1][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:56:33 - [THYMELEAF][http-nio-8081-exec-1][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:56:42 - [THYMELEAF][http-nio-8081-exec-6][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:56:42 - [THYMELEAF][http-nio-8081-exec-6][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:56:48 - [THYMELEAF][http-nio-8081-exec-1][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:56:48 - [THYMELEAF][http-nio-8081-exec-1][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:56:58 - [THYMELEAF][http-nio-8081-exec-1][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:56:58 - [THYMELEAF][http-nio-8081-exec-1][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:04 - [THYMELEAF][http-nio-8081-exec-4][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:04 - [THYMELEAF][http-nio-8081-exec-4][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:05 - [THYMELEAF][http-nio-8081-exec-6][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:08 - [THYMELEAF][http-nio-8081-exec-9][contact] Deprecated unwrapped fragment expression "fragments/head :: head" found in template contact, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:09 - [THYMELEAF][http-nio-8081-exec-10][transaction] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transaction, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:12 - [THYMELEAF][http-nio-8081-exec-3][transfert] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transfert, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:14 - [THYMELEAF][http-nio-8081-exec-5][message] Deprecated unwrapped fragment expression "fragments/head :: head" found in template message, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:17 - [THYMELEAF][http-nio-8081-exec-7][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:17 - [THYMELEAF][http-nio-8081-exec-7][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:22 - [THYMELEAF][http-nio-8081-exec-10][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:34 - [THYMELEAF][http-nio-8081-exec-3][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:38 - [THYMELEAF][http-nio-8081-exec-6][contact] Deprecated unwrapped fragment expression "fragments/head :: head" found in template contact, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:44 - [THYMELEAF][http-nio-8081-exec-8][contact] Deprecated unwrapped fragment expression "fragments/head :: head" found in template contact, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:47 - [THYMELEAF][http-nio-8081-exec-1][transaction] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transaction, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:57:57 - Tentative de création d'une transaction
+2025-09-13 10:57:57 - [THYMELEAF][http-nio-8081-exec-5][transaction] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transaction, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:01 - [THYMELEAF][http-nio-8081-exec-6][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:01 - [THYMELEAF][http-nio-8081-exec-6][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:03 - [THYMELEAF][http-nio-8081-exec-8][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:13 - [THYMELEAF][http-nio-8081-exec-1][transfert] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transfert, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:22 - [THYMELEAF][http-nio-8081-exec-5][transfert] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transfert, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:33 - [THYMELEAF][http-nio-8081-exec-9][transfert] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transfert, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:37 - [THYMELEAF][http-nio-8081-exec-2][message] Deprecated unwrapped fragment expression "fragments/head :: head" found in template message, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:40 - [THYMELEAF][http-nio-8081-exec-1][message] Deprecated unwrapped fragment expression "fragments/head :: head" found in template message, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:46 - [THYMELEAF][http-nio-8081-exec-5][contact] Deprecated unwrapped fragment expression "fragments/head :: head" found in template contact, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:49 - [THYMELEAF][http-nio-8081-exec-9][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:52 - [THYMELEAF][http-nio-8081-exec-2][transaction] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transaction, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:58:57 - Tentative de création d'une transaction
+2025-09-13 10:58:57 - [THYMELEAF][http-nio-8081-exec-3][transaction] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transaction, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:06 - [THYMELEAF][http-nio-8081-exec-7][transaction] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transaction, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:12 - [THYMELEAF][http-nio-8081-exec-8][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:12 - [THYMELEAF][http-nio-8081-exec-8][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:14 - [THYMELEAF][http-nio-8081-exec-2][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:15 - [THYMELEAF][http-nio-8081-exec-4][contact] Deprecated unwrapped fragment expression "fragments/head :: head" found in template contact, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:15 - [THYMELEAF][http-nio-8081-exec-1][transaction] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transaction, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:16 - [THYMELEAF][http-nio-8081-exec-3][transfert] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transfert, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:18 - [THYMELEAF][http-nio-8081-exec-7][message] Deprecated unwrapped fragment expression "fragments/head :: head" found in template message, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:29 - [THYMELEAF][http-nio-8081-exec-6][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:29 - [THYMELEAF][http-nio-8081-exec-6][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:36 - [THYMELEAF][http-nio-8081-exec-10][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:36 - [THYMELEAF][http-nio-8081-exec-10][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:36 - [THYMELEAF][http-nio-8081-exec-8][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 10:59:48 - [THYMELEAF][http-nio-8081-exec-1][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:29 - [THYMELEAF][http-nio-8081-exec-6][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:32 - [THYMELEAF][http-nio-8081-exec-10][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:32 - [THYMELEAF][http-nio-8081-exec-10][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:33 - [THYMELEAF][http-nio-8081-exec-8][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:35 - [THYMELEAF][http-nio-8081-exec-2][contact] Deprecated unwrapped fragment expression "fragments/head :: head" found in template contact, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:35 - [THYMELEAF][http-nio-8081-exec-4][transaction] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transaction, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:36 - [THYMELEAF][http-nio-8081-exec-3][transfert] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transfert, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:37 - [THYMELEAF][http-nio-8081-exec-6][message] Deprecated unwrapped fragment expression "fragments/head :: head" found in template message, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:39 - [THYMELEAF][http-nio-8081-exec-7][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:39 - [THYMELEAF][http-nio-8081-exec-7][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:03:52 - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m44s476ms).
+2025-09-13 11:11:20 - [THYMELEAF][http-nio-8081-exec-8][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:11:20 - [THYMELEAF][http-nio-8081-exec-2][contact] Deprecated unwrapped fragment expression "fragments/head :: head" found in template contact, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:11:21 - [THYMELEAF][http-nio-8081-exec-5][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:11:21 - [THYMELEAF][http-nio-8081-exec-5][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:16:11 - [THYMELEAF][http-nio-8081-exec-7][user] Deprecated unwrapped fragment expression "fragments/head :: head" found in template user, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:16:13 - [THYMELEAF][http-nio-8081-exec-8][contact] Deprecated unwrapped fragment expression "fragments/head :: head" found in template contact, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:16:15 - [THYMELEAF][http-nio-8081-exec-2][transaction] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transaction, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:16:17 - [THYMELEAF][http-nio-8081-exec-5][transfert] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transfert, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:16:27 - [THYMELEAF][http-nio-8081-exec-7][home] Deprecated unwrapped fragment expression "fragments/head :: head" found in template home, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:16:27 - [THYMELEAF][http-nio-8081-exec-7][home] Deprecated unwrapped fragment expression "fragments/menu :: menuPrincipal" found in template home, line 8, col 9. Please use the complete syntax of fragment expressions instead ("~{fragments/menu :: menuPrincipal}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:16:30 - [THYMELEAF][http-nio-8081-exec-9][transfert] Deprecated unwrapped fragment expression "fragments/head :: head" found in template transfert, line 3, col 7. Please use the complete syntax of fragment expressions instead ("~{fragments/head :: head}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-09-13 11:18:36 - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-13 11:18:36 - Graceful shutdown complete
+2025-09-13 11:18:36 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-13 11:18:36 - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-09-13 11:18:36 - HikariPool-1 - Shutdown initiated...
+2025-09-13 11:18:36 - HikariPool-1 - Shutdown completed.
